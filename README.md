@@ -30,8 +30,20 @@ Get-FileHash .\Underworld_x64.exe -Algorithm SHA256 | Format-List
 
 ## Zapret (обход блокировок)
 
-Бандл zapret — это архивы от [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube). Приложение скачивает их само и проверяет, что это архив с `bin/winws.exe` или `bin/winws2.exe`. Если скачать не удалось, положите zip в `%APPDATA%\underworld\runtime` вручную.
+Приложение берёт сборку из [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube):
+скачивает zip последнего релиза, проверяет, что внутри есть `bin/winws.exe` или `bin/winws2.exe`
+(в 2.0 бинарь называется `winws2.exe`), и раскладывает в `%APPDATA%\underworld\runtime\zapret`.
+Portable-версия кладёт всё в свою папку `data\runtime\zapret`.
 
+Если скачать не удалось:
+
+1. Откройте Flowseal → Releases → скачайте `zapret-discord-youtube-*.zip` вручную.
+2. В приложении: Zapret → «Компонент и обновления» → **Из архива** → выберите этот zip.
+3. Либо распакуйте архив так, чтобы `general.bat` лежал прямо в
+   `%APPDATA%\underworld\runtime\zapret\`, и перезапустите приложение.
+
+Ошибка «архив повреждён или неполный» значит, что в выбранном файле нет `bin/winws*.exe` —
+обычно это не тот архив (например, установщик вместо сборки). Скачайте zip, а не `.exe`.
 ## Права
 
 Файлы распространяются как есть. Автор: RainShinay. Вопросы — в Telegram-боте [@UnderworldAppLAN_bot](https://t.me/UnderworldAppLAN_bot).
