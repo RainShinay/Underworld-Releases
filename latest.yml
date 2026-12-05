@@ -1,8 +1,8 @@
-version: 1.3.2
+version: 1.3.3
 files:
   - url: Underworld_x64.exe
-    sha512: Mm0CV8AL0yoNUnHhrVbexKibrny9evSrSOEUApc/k4osQIRmy32ScpL7U5KY+N5vFBjkzT7WdWKE0tdMagb9iw==
-    size: 87359151
+    sha512: BTUk35s41dtqrK4SxC5K+gadSnImVfdMzqHat4PnofML8mKMsiwWscvGb3e+khsPqXGcKaRVR/SzmP1LbUpu4w==
+    size: 87359702
 path: Underworld_x64.exe
-sha512: Mm0CV8AL0yoNUnHhrVbexKibrny9evSrSOEUApc/k4osQIRmy32ScpL7U5KY+N5vFBjkzT7WdWKE0tdMagb9iw==
-releaseDate: '2026-12-05T02:20:49.399Z'
+sha512: BTUk35s41dtqrK4SxC5K+gadSnImVfdMzqHat4PnofML8mKMsiwWscvGb3e+khsPqXGcKaRVR/SzmP1LbUpu4w==
+releaseDate: '2026-12-05T02:46:56.405Z'
