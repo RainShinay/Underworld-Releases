@@ -1,0 +1,8 @@
+version: 1.2.0
+files:
+  - url: Underworld_x64.exe
+    sha512: bKFYIXFIjLlWlsppCJbdgh94/Q6PT/6Vxw5+t6Kt1ZaV+R7wtUjPuLXR/v6Xo0kFRd1e+VdDy5ZFnkVzcN1iSQ==
+    size: 87346775
+path: Underworld_x64.exe
+sha512: bKFYIXFIjLlWlsppCJbdgh94/Q6PT/6Vxw5+t6Kt1ZaV+R7wtUjPuLXR/v6Xo0kFRd1e+VdDy5ZFnkVzcN1iSQ==
+releaseDate: '2026-12-04T00:00:00.000Z'
